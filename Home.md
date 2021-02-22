@@ -15,7 +15,7 @@
     * disables counter and sets it to 0 to prevent free running.
 
 * TIM0 (8 bit): _refresh-timer_
-  * responsible for updating the 7-segment displays (multiplexing of 2x6 digits)
+  * responsible for updating the 7-segment displays (multiplexing of 2x3 digits)
   * prescaler: 256
   * overflow: draws next digit every 10 ms (precisely: 8.889 ms). Starts with the first digit, after reaching the sixth.
 
