@@ -29,5 +29,5 @@
   * PORT A[2:7]: multiplexing lines for the 6 7-segment digits
 
 * ADC
-  * CH0: analog voltage, representing the temperature at the roof sensor.
-  * CH1: analog voltage, representing the temperature at the boiler sensor.
+  * CH0: analog voltage, representing the temperature at the **roof** sensor.
+  * CH1: analog voltage, representing the temperature at the **boiler** sensor.
