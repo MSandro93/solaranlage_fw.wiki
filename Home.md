@@ -28,6 +28,7 @@
   * PORT B[0:7]: 7-segment control
   * PORT A[2:7]: multiplexing lines for the 6 7-segment digits
 
-* ADC
+* ADC<br/>
+  Remark: 120°C are projected to 80% of FSC range.
   * CH0: analog voltage, representing the temperature at the **roof** sensor.
   * CH1: analog voltage, representing the temperature at the **boiler** sensor.
