@@ -5,7 +5,7 @@
 
 **Peripheral usage:**<br/>
 
-* TIM1 (16 bit): timeout-timer
+* TIM1 (16 bit): _timeout-timer_
   * responsible for switching the device back off (state 1) if no user input occures for 10s (precisely: 9.103 s)
   * prescaler: 1024
   * not freerunning
@@ -14,12 +14,12 @@
     * resets state mashine to state 1. (showing current temperatures)
     * disables counter and sets it to 0 to prevent free running.
 
-* TIM0 (8 bit): refresh-timer
+* TIM0 (8 bit): _refresh-timer_
   * responsible for updating the 7-segment displays (multiplexing of 2x6 digits)
   * prescaler: 256
   * overflow: draws next digit every 10 ms (precisely: 8.889 ms). Starts with the first digit, after reaching the sixth.
 
-* TIM2 (8 bit): sampling-timer
+* TIM2 (8 bit): _sampling-timer_
   * responsible for sampling the temperature sensors every 2 seconds (precisely: 2.196 s)
   * prescaler: 1024
   * overflow: samples temperature sensors every 2.196 s an stores the values global.
