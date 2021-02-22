@@ -23,3 +23,11 @@
   * responsible for sampling the temperature sensors every 2 seconds (precisely: 2.196 s)
   * prescaler: 1024
   * overflow: samples temperature sensors every 2.196 s an stores the values global.
+
+* GPIOs
+  * PORT B[0:7]: 7-segment control
+  * PORT A[2:7]: multiplexing lines for the 6 7-segment digits
+
+* ADC
+  * CH0: analog voltage, representing the temperature at the roof sensor.
+  * CH1: analog voltage, representing the temperature at the boiler sensor.
