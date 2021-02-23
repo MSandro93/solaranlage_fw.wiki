@@ -1,4 +1,4 @@
-**Basclock:**<br/>
+**Baseclock:**<br/>
 * 7.3728 Mhz
 <br/>
 <br/>
