@@ -24,8 +24,8 @@
 * TIM2 (8 bit): _sampling-timer_
   * responsible for sampling the temperature sensors every 2 seconds (precisely: 2.196 s)
   * mode: Fast PWM (for pump control)
-  * prescaler: 1024
-  * overflow: samples temperature sensors every 2.196 s an stores the values global.
+  * prescaler: 32
+  * overflow: counter is increased, until it reaches 1807. Than the temperature sensors get sampled. -> temeprature sampling every 1.999 s.
 
 * GPIOs
   * PORT B[0:7]: 7-segment control
